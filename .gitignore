@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+.git/
+
+# Secrets and local configuration
+.env
+.streamlit/secrets.toml
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Training data not needed by the deployed app
+data/data.csv
+data/processed_tracks.csv
+data/data_by_artist.csv
+data/data_by_genres.csv
+data/data_by_year.csv
